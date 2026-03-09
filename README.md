@@ -1,24 +1,42 @@
 # Healthcare Claims Analytics Dashboard
 
-## Overview
-This project analyzes healthcare claim data to understand revenue trends,
-provider performance, and procedure frequency.
+![Dashboard](dashboard.png)
 
-## Tools Used
+## Project Overview
+This project analyzes healthcare claims data to identify revenue trends,
+provider performance, and procedure frequency using SQL Server and Power BI.
+
+## Tools & Technologies
 - SQL Server
 - Power BI
 - Git
 - GitHub
+
+## Dataset
+The dataset includes the following tables:
+
+- Claims
+- Patients
+- Providers
+- Insurance
+- Services
+
+These tables simulate healthcare claim data similar to the 837 transaction format.
 
 ## Key Metrics
 - Total Revenue
 - Total Claims
 - Average Claim Amount
 
-## Insights
-- Medicare generates the highest claim revenue.
-- City Hospital is the top provider by revenue.
-- Office visits are the most frequent procedure.
+## Key Insights
+- Medicare generated the highest revenue among insurance providers.
+- City Hospital is the top-performing provider by revenue.
+- Office visits are the most frequently performed procedure.
 
-## Dashboard
-![Dashboard](dashboard.png)
+## Dashboard Features
+- Revenue analysis by insurance
+- Provider performance analysis
+- Procedure frequency analysis
+- KPI cards for revenue, claims, and average claim value
+
+## Project Structure
