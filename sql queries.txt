@@ -1,0 +1,23 @@
+-- Total Revenue
+SELECT SUM(total_amount) AS total_revenue
+FROM claims;
+
+-- Total Claims
+SELECT COUNT(*) AS total_claims
+FROM claims;
+
+-- Revenue by Provider
+SELECT p.provider_name,
+SUM(c.total_amount) AS revenue
+FROM claims c
+JOIN providers p
+ON c.provider_id = p.provider_id
+GROUP BY p.provider_name;
+
+-- Revenue by Insurance
+SELECT i.insurance_name,
+SUM(c.total_amount) AS revenue
+FROM claims c
+JOIN insurance i
+ON c.insurance_id = i.insurance_id
+GROUP BY i.insurance_name;
